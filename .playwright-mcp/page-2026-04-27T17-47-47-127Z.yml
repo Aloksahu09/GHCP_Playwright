@@ -1,0 +1,137 @@
+- generic [active] [ref=e1]:
+  - table [ref=e4]:
+    - rowgroup [ref=e5]:
+      - row [ref=e6]:
+        - cell [ref=e7]:
+          - table [ref=e8]:
+            - rowgroup [ref=e9]:
+              - row [ref=e10]:
+                - cell [ref=e11]:
+                  - img [ref=e12]
+                - cell [ref=e13]
+                - cell [ref=e14]
+      - 'row "Work Basket Logout Refresh ISO Claim Search Report User Name: Alok.S Azentio English" [ref=e86]':
+        - 'cell "Work Basket Logout Refresh ISO Claim Search Report User Name: Alok.S Azentio English" [ref=e87]':
+          - table [ref=e17]:
+            - rowgroup [ref=e18]:
+              - 'row "Work Basket Logout Refresh ISO Claim Search Report User Name: Alok.S Azentio English" [ref=e88]':
+                - cell "Work Basket Logout Refresh ISO Claim Search Report" [ref=e20]:
+                  - list [ref=e22]:
+                    - listitem:
+                      - link "Work Basket" [ref=e23] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                        - text: Work Basket
+                        - img [ref=e24]
+                    - listitem:
+                      - link "Logout" [ref=e25] [cursor=pointer]:
+                        - /url: /pis01/loginAction.do?method=logout
+                    - listitem:
+                      - link "Refresh" [ref=e26] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - listitem:
+                      - link "ISO Claim Search Report" [ref=e27] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                - 'cell "User Name: Alok.S" [ref=e28]':
+                  - text: "User Name:"
+                  - link "Alok.S" [ref=e29] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - cell [ref=e30]
+                - cell "Azentio" [ref=e89]:
+                  - combobox [ref=e32]:
+                    - option "SIU Manager"
+                    - option "TX MGA Admin"
+                    - option "TX MGA Supervisor"
+                    - option "Accounting"
+                    - option "Claims Adjuster"
+                    - option "Customer Service"
+                    - option "TX MGA"
+                    - option "Auditor"
+                    - option "Administrator"
+                    - option "Claims Supervisor"
+                    - option "Reporting"
+                    - option "Azentio" [selected]
+                    - option "Claims Admin"
+                    - option "Product"
+                - cell [ref=e33]
+                - cell "English" [ref=e34]:
+                  - combobox [ref=e35]:
+                    - option "English" [selected]
+                - cell [ref=e36]
+      - 'row "Litigation Calendar [ SubOrdinate] [My Open Features : 0] Menu Completed Tasks" [ref=e37]':
+        - 'cell "Litigation Calendar [ SubOrdinate] [My Open Features : 0] Menu Completed Tasks" [ref=e38]':
+          - table [ref=e40]:
+            - rowgroup [ref=e41]:
+              - 'row "Litigation Calendar [ SubOrdinate] [My Open Features : 0] Menu" [ref=e42]':
+                - 'cell "Litigation Calendar [ SubOrdinate] [My Open Features : 0]" [ref=e43]':
+                  - table [ref=e45]:
+                    - rowgroup [ref=e46]:
+                      - 'row "Litigation Calendar [ SubOrdinate] [My Open Features : 0]" [ref=e47]':
+                        - cell "Litigation Calendar" [ref=e48] [cursor=pointer]:
+                          - link "Litigation Calendar" [ref=e50]:
+                            - /url: javascript:void(0);
+                        - cell "[ SubOrdinate]" [ref=e51] [cursor=pointer]:
+                          - generic [ref=e52]:
+                            - text: "["
+                            - link "SubOrdinate" [ref=e53]:
+                              - /url: javascript:void(0);
+                            - text: "]"
+                        - 'cell "[My Open Features : 0]" [ref=e54] [cursor=pointer]':
+                          - generic [ref=e55]:
+                            - text: "["
+                            - 'link "My Open Features : 0" [ref=e56]':
+                              - /url: javascript:void(0);
+                            - text: "]"
+                        - cell [ref=e57] [cursor=pointer]
+                        - cell [ref=e58]
+                        - cell [ref=e59] [cursor=pointer]
+                      - row
+                - cell "Menu" [ref=e60]:
+                  - table [ref=e62]:
+                    - rowgroup [ref=e63]:
+                      - row "Menu" [ref=e64]:
+                        - cell "Menu" [ref=e65]:
+                          - generic [ref=e67]:
+                            - list [ref=e69]:
+                              - listitem [ref=e70]:
+                                - link "Menu" [ref=e72] [cursor=pointer]:
+                                  - /url: "#"
+                                  - text: Menu
+                              - listitem [ref=e73]
+                            - term [ref=e75] [cursor=pointer]
+                            - definition [ref=e76]:
+                              - iframe [ref=e77]:
+                                - generic [ref=f45e2]:
+                                  - term [ref=f45e3] [cursor=pointer]: Transaction
+                                  - definition [ref=f45e4]:
+                                    - generic [ref=f45e5]:
+                                      - term [ref=f45e6] [cursor=pointer]: Underwriting
+                                      - definition [ref=f45e7]:
+                                        - list [ref=f45e8]:
+                                          - listitem [ref=f45e9]:
+                                            - link "Application / Policy" [ref=f45e10] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                      - term [ref=f45e11] [cursor=pointer]: Claims
+                                      - definition [ref=f45e12]:
+                                        - list [ref=f45e13]:
+                                          - listitem [ref=f45e14]:
+                                            - link "Claims Registration" [ref=f45e15] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                  - term [ref=f45e16] [cursor=pointer]: Reports And Queries
+                                  - definition [ref=f45e17]:
+                                    - list [ref=f45e19]:
+                                      - listitem [ref=f45e20]:
+                                        - link "Base Reports" [ref=f45e21] [cursor=pointer]:
+                                          - /url: javascript:void(0);
+                      - row:
+                        - cell
+              - row "Completed Tasks" [ref=e78]:
+                - cell "Completed Tasks" [ref=e79]:
+                  - link "Completed Tasks" [ref=e81] [cursor=pointer]:
+                    - /url: javascript:void(0)
+  - status [ref=e82]
+  - generic [ref=e83]:
+    - button "Live Chat" [ref=e84] [cursor=pointer]
+    - iframe [ref=e85]:
+      - img [ref=f50e5] [cursor=pointer]
+  - iframe
+  - iframe

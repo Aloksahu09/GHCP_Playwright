@@ -1,0 +1,2 @@
+[    2901ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://practice.qabrains.com/ecommerce/login:0
+[   23411ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://admin.qabrains.com/api/v1/categories:0

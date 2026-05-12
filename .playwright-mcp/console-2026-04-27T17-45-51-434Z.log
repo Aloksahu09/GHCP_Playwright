@@ -1,0 +1,1310 @@
+[  -32225ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://mirror2.prontoinsurance.com/pis01/nrmldashboard.do?method=loadDashBoard:0
+[  -32216ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://mirror2.prontoinsurance.com/pis01/dashboard.do?method=loadDashBoard:0
+[  -32095ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  -32095ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  -32095ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  -32095ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  -32095ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  -32095ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  -32095ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  -32094ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  -28487ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://whatfix.com/34f8ddf0-3c98-11e7-a922-04013d24cf02/integration/34f8ddf0-3c98-11e7-a922-04013d24cf02.nocache.js?remove_sf_plugin_script=false:0
+[  -28487ms] [ERROR] Refused to execute script from 'https://whatfix.com/34f8ddf0-3c98-11e7-a922-04013d24cf02/integration/34f8ddf0-3c98-11e7-a922-04013d24cf02.nocache.js?remove_sf_plugin_script=false' because its MIME type ('') is not executable, and strict MIME type checking is enabled. @ https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:0
+[      11ms] Unexpected token '<'
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[      11ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[     391ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[    1387ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[    2392ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[    3393ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[    4392ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[    5392ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[    6396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[    7396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[    8398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[    9398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   10398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   11399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   12397ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   13396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   14395ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   15396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   16397ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   17397ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   18399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   19396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   20398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   21396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   22424ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   23461ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   24399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   25396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   26393ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   27396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   28396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   29395ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   30398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   31396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   32397ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   33397ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   34398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   35399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   36398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   37399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   38398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   39397ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   40397ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   41395ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   42398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   43395ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   44396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   45398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   46396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   47398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   48395ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   49397ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   50396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   51396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   52393ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   53394ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   54398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   55395ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   56396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   57394ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   58399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   59398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   60396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   61396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   62395ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   63395ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   64398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   65397ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   66400ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   67398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   68399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   69397ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   70401ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   71400ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   72400ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   73399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   74397ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   75399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   76399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   77399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   78399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   79400ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   80398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   81399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   82397ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   83396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   84399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   85398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   86394ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   87401ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   88396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   89400ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   90398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   91399ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   92400ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   93401ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   94396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   95396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   96396ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   97398ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.8987252325517885:1243:9
+[   97820ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[   97821ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[   97822ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[   97822ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[   97822ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[   97823ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[   97823ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[   97824ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[   98552ms] Unexpected token '<'
+[  101637ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://mirror2.prontoinsurance.com/pis01/nrmldashboard.do?method=loadDashBoard:0
+[  102726ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102727ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102728ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102728ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102729ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102729ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102729ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102730ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102742ms] Unexpected token '<'
+[  102757ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102758ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102759ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102759ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102759ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102760ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102760ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102760ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102787ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102788ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102788ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102789ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102789ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102789ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102789ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  102790ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  107820ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://whatfix.com/34f8ddf0-3c98-11e7-a922-04013d24cf02/integration/34f8ddf0-3c98-11e7-a922-04013d24cf02.nocache.js?remove_sf_plugin_script=false:0
+[  107820ms] [ERROR] Refused to execute script from 'https://whatfix.com/34f8ddf0-3c98-11e7-a922-04013d24cf02/integration/34f8ddf0-3c98-11e7-a922-04013d24cf02.nocache.js?remove_sf_plugin_script=false' because its MIME type ('') is not executable, and strict MIME type checking is enabled. @ https://mirror2.prontoinsurance.com/pis01/clmmyTask.do?method=loadMyTask&sid=0.4610241706459669:0
+[  116666ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  116668ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  116669ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  116669ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  116670ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  116670ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  116671ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  116671ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  117423ms] Unexpected token '<'
+[  118897ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://mirror2.prontoinsurance.com/pis01/dashboard.do?method=loadDashBoard:0
+[  118903ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://mirror2.prontoinsurance.com/pis01/nrmldashboard.do?method=loadDashBoard:0
+[  119222ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  119223ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  119223ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  119223ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  119223ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  119224ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  119224ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  119224ms] [LOG] [jquery.form] terminating; zero elements found by selector @ https://mirror2.prontoinsurance.com/pis01/js/common/jquery/jquery.form.js?v=02082019128399:1269
+[  119352ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  119871ms] Unexpected token '<'
+[  120333ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  121343ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  122340ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  123209ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://whatfix.com/34f8ddf0-3c98-11e7-a922-04013d24cf02/integration/34f8ddf0-3c98-11e7-a922-04013d24cf02.nocache.js?remove_sf_plugin_script=false:0
+[  123210ms] [ERROR] Refused to execute script from 'https://whatfix.com/34f8ddf0-3c98-11e7-a922-04013d24cf02/integration/34f8ddf0-3c98-11e7-a922-04013d24cf02.nocache.js?remove_sf_plugin_script=false' because its MIME type ('') is not executable, and strict MIME type checking is enabled. @ https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:0
+[  123332ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  124334ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  125332ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  126330ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  127339ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  128339ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  129336ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  130337ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  131341ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  132339ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  133339ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  134338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  135338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  136339ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  137338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  138342ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  139333ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  140337ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  141342ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  142339ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  143338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  144337ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  145335ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  146338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  147333ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  148337ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  149335ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  150338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  151335ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  152336ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  153336ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  154338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  155336ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  156336ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  157335ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  158336ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  159332ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  160336ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  161338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  162337ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  163337ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  164338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  165335ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  166338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  167338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  168336ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  169338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  170337ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  171338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  172335ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  173336ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  174338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  175338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  176338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  177334ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  178340ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  179335ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  180337ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  181335ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  182335ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  183349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  184338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  185335ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  186338ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  187335ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  188343ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  189340ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  190340ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  191345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  192341ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  193345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  194344ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  195346ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  196346ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  197344ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  198342ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  199340ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  200344ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  201345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  202345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  203341ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  204343ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  205344ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  206347ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  207345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  208345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  209345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  210343ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  211345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  212346ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  213345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  214345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  215341ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  216343ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  217343ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  218345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  219343ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  220346ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  221344ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  222342ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  223345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  224361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  225340ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  226342ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  227344ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  228343ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  229343ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  230345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  231346ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  232344ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  233344ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  234343ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  235341ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  236343ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  237344ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  238340ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  239343ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  240345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  241345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  242344ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  243345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  244341ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  245345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  246343ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  247345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  248350ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  249350ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  250351ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  251349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  252350ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  253346ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  254350ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  255350ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  256349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  257349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  258350ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  259348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  260349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  261348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  262348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  263349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  264349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  265350ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  266348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  267348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  268348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  269349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  270347ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  271345ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  272346ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  273348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  274350ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  275350ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  276348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  277348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  278349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  279349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  280349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  281349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  282349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  283351ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  284349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  285348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  286346ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  287347ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  288349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  289348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  290348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  291349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  292349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  293348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  294348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  295346ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  296347ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  297351ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  298349ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  299346ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  300346ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  301347ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  302348ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  303351ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  304350ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  305350ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  306350ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  307350ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  308346ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  309352ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  310352ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  311354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  312357ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  313356ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  314364ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  315353ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  316354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  317353ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  318357ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  319354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  320357ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  321355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  322354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  323355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  324354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  325353ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  326356ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  327356ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  328355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  329354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  330357ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  331355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  332352ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  333354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  334354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  335355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  336354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  337352ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  338357ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  339355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  340356ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  341355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  342354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  343355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  344355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  345352ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  346353ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  347354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  348355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  349354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  350355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  351353ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  352359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  353354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  354352ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  355353ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  356353ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  357355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  358357ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  359357ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  360355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  361354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  362355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  363354ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  364353ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  365353ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  366355ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  367352ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  368358ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  369360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  370360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  371360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  372360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  373360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  374361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  375358ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  376361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  377360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  378360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  379358ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  380360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  381362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  382360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  383360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  384360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  385361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  386361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  387358ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  388360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  389359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  390360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  391359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  392359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  393360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  394360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  395361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  396359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  397360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  398360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  399358ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  400358ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  401358ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  402360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  403360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  404358ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  405361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  406364ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  407360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  408360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  409360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  410359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  411358ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  412361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  413357ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  414359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  415359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  416360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  417361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  418357ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  419358ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  420357ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  421359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  422359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  423359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  424358ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  425360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  426358ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  427361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  428360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  429358ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  430363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  431367ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  432362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  433361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  434362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  435363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  436361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  437362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  438362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  439362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  440360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  441364ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  442362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  443362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  444363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  445363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  446363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  447363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  448362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  449363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  450361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  451362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  452362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  453363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  454360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  455365ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  456362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  457362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  458362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  459363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  460362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  461363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  462363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  463363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  464362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  465359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  466361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  467361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  468361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  469360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  470363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  471360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  472361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  473363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  474360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  475361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  476361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  477363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  478361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  479363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  480361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  481361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  482359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  483362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  484361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  485361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  486360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  487362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  488361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  489362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  490362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  491369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  492368ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  493371ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  494369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  495370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  496371ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  497370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  498371ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  499376ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  500369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  501369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  502369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  503369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  504368ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  505369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  506369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  507370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  508370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  509369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  510370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  511371ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  512370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  513371ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  514371ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  515369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  516371ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  517379ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  518370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  519372ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  520369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  521370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  522370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  523371ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  524375ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  525370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  526369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  527369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  528369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  529370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  530370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  531370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  532369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  533371ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  534370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  535370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  536370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  537370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  538370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  539371ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  540370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  541369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  542368ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  543369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  544368ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  545369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  546382ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  547376ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  548370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  549370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  550370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  551362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  552362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  553359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  554360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  555360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  556360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  557374ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  558361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  559362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  560362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  561364ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  562365ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  563361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  564361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  565375ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  566362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  567361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  568360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  569361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  570366ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  571360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  572360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  573360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  574361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  575360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  576359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  577359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  578360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  579360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  580360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  581360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  582359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  583360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  584576ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  585370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  586370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  587364ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  588372ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  589367ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  590361ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  591369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  592360ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  593359ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  594370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  595368ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  596367ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  597375ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  598375ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  599363ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  600367ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  601372ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  602369ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  603372ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  604372ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  605370ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  606362ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9
+[  607373ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://mirror2.prontoinsurance.com/pis01/wfdemoindex.do?method=loadMyTask&sid=0.5456977225752592:1243:9

@@ -1,0 +1,36 @@
+{
+  "name": "playwright-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "open-html": "npx playwright show-report",
+    "generate-allure": "npx allure generate allure-results --clean",
+    "open-allure": "npx allure open",
+    "uimode": "npx playwright test --ui",
+    "test-headed": "npx playwright test --headed",
+    "failed-tests": "npx playwright test --last-failed",
+    "test-debug": "npx playwright test --debug",
+    "test-chromium": "npx playwright test --project=chromium",
+    "test-firefox": "npx playwright test --project=firefox",
+    "test-webkit": "npx playwright test --project=webkit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "allure-playwright": "^3.7.1"
+  },
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    }
+  }
+}

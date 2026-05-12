@@ -1,0 +1,318 @@
+- generic [ref=e1]:
+  - table [ref=e4]:
+    - rowgroup [ref=e5]:
+      - 'row "Beyontec Suite : Version 7.8" [ref=e6]':
+        - 'cell "Beyontec Suite : Version 7.8" [ref=e7]':
+          - table [ref=e8]:
+            - rowgroup [ref=e9]:
+              - row [ref=e10]:
+                - cell [ref=e11]:
+                  - img [ref=e12]
+                - cell [ref=e13]
+                - cell [ref=e14]
+          - text: "Beyontec Suite : Version 7.8"
+      - 'row "Work Basket Logout Refresh User Name: Alok.S Azentio English" [ref=e61]':
+        - 'cell "Work Basket Logout Refresh User Name: Alok.S Azentio English" [ref=e62]':
+          - table [ref=e63]:
+            - rowgroup [ref=e64]:
+              - 'row "Work Basket Logout Refresh User Name: Alok.S Azentio English" [ref=e65]':
+                - cell "Work Basket Logout Refresh" [ref=e66]:
+                  - list [ref=e68]:
+                    - listitem:
+                      - link "Work Basket" [active] [ref=e69] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                        - text: Work Basket
+                        - img [ref=e70]
+                    - listitem:
+                      - link "Logout" [ref=e71] [cursor=pointer]:
+                        - /url: /pis01/loginAction.do?method=logout
+                    - listitem:
+                      - link "Refresh" [ref=e72] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                - cell [ref=e73]
+                - 'cell "User Name: Alok.S" [ref=e74]':
+                  - text: "User Name:"
+                  - link "Alok.S" [ref=e75] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - cell [ref=e76]
+                - cell "Azentio" [ref=e77]:
+                  - combobox [ref=e78]:
+                    - option "---Select---"
+                    - option "Claims Adjuster"
+                    - option "Azentio" [selected]
+                    - option "TX MGA Admin"
+                    - option "Product"
+                    - option "Accounting"
+                    - option "TX MGA Supervisor"
+                    - option "Claims Supervisor"
+                    - option "TX MGA"
+                    - option "Administrator"
+                    - option "Reporting"
+                    - option "SIU Manager"
+                    - option "Customer Service"
+                    - option "Auditor"
+                    - option "Claims Admin"
+                - cell [ref=e79]
+                - cell "English" [ref=e80]:
+                  - combobox [ref=e81]:
+                    - option "English" [selected]
+                - cell [ref=e82]
+      - row "[ SubOrdinates Task] Menu Completed Tasks" [ref=e83]:
+        - cell "[ SubOrdinates Task] Menu Completed Tasks" [ref=e84]:
+          - table [ref=e18]:
+            - rowgroup [ref=e19]:
+              - row "[ SubOrdinates Task] Menu" [ref=e85]:
+                - cell "[ SubOrdinates Task]" [ref=e86]:
+                  - table [ref=e88]:
+                    - rowgroup [ref=e89]:
+                      - row "[ SubOrdinates Task]" [ref=e90]:
+                        - cell "[ SubOrdinates Task]" [ref=e91] [cursor=pointer]:
+                          - generic [ref=e92]:
+                            - text: "["
+                            - link "SubOrdinates Task" [ref=e93]:
+                              - /url: javascript:void(0);
+                            - text: "]"
+                        - cell [ref=e94]
+                        - cell [ref=e95]
+                        - cell [ref=e96] [cursor=pointer]
+                - cell "Menu" [ref=e97]:
+                  - table [ref=e99]:
+                    - rowgroup [ref=e100]:
+                      - row "Menu" [ref=e101]:
+                        - cell "Menu" [ref=e102]:
+                          - generic [ref=e104]:
+                            - list [ref=e106]:
+                              - listitem [ref=e107]:
+                                - link "Menu" [ref=e109] [cursor=pointer]:
+                                  - /url: "#"
+                            - term [ref=e110] [cursor=pointer]
+                            - definition [ref=e111]:
+                              - iframe [ref=e112]:
+                                - generic [ref=f23e2]:
+                                  - term [ref=f23e3] [cursor=pointer]: Transaction
+                                  - definition [ref=f23e4]:
+                                    - generic [ref=f23e5]:
+                                      - term [ref=f23e6] [cursor=pointer]: Underwriting
+                                      - definition [ref=f23e7]:
+                                        - list [ref=f23e8]:
+                                          - listitem [ref=f23e9]:
+                                            - link "Minute Quote" [ref=f23e10] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e11]:
+                                          - listitem [ref=f23e12]:
+                                            - link "Application / Policy" [ref=f23e13] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e14]:
+                                          - listitem [ref=f23e15]:
+                                            - link "Underwriting Process" [ref=f23e16] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e17]:
+                                          - listitem [ref=f23e18]:
+                                            - link "Mid Term Agent" [ref=f23e19] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                      - term [ref=f23e20] [cursor=pointer]: Payments
+                                      - definition [ref=f23e21]:
+                                        - list [ref=f23e22]:
+                                          - listitem [ref=f23e23]:
+                                            - link "Payments" [ref=f23e24] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e25]:
+                                          - listitem [ref=f23e26]:
+                                            - link "Payment Reversal" [ref=f23e27] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e28]:
+                                          - listitem [ref=f23e29]:
+                                            - link "Vendor Payments" [ref=f23e30] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e31]:
+                                          - listitem [ref=f23e32]:
+                                            - link "Agency Commission Process" [ref=f23e33] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                      - term [ref=f23e34] [cursor=pointer]: Claims
+                                      - definition [ref=f23e35]:
+                                        - list [ref=f23e36]:
+                                          - listitem [ref=f23e37]:
+                                            - link "First Notice Of Loss" [ref=f23e38] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e39]:
+                                          - listitem [ref=f23e40]:
+                                            - link "Claims Registration" [ref=f23e41] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                      - term [ref=f23e42] [cursor=pointer]: Billing
+                                      - definition [ref=f23e43]:
+                                        - list [ref=f23e44]:
+                                          - listitem [ref=f23e45]:
+                                            - link "Collections" [ref=f23e46] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e47]:
+                                          - listitem [ref=f23e48]:
+                                            - link "Write off collected fees" [ref=f23e49] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e50]:
+                                          - listitem [ref=f23e51]:
+                                            - link "Collection Reversal" [ref=f23e52] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e53]:
+                                          - listitem [ref=f23e54]:
+                                            - link "Write Off All" [ref=f23e55] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                      - term [ref=f23e56] [cursor=pointer]: BLOCKED ACCOUNT Lookup
+                                      - definition [ref=f23e57]:
+                                        - list [ref=f23e58]:
+                                          - listitem [ref=f23e59]:
+                                            - link "BLOCKED ACCOUNT" [ref=f23e60] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                  - term [ref=f23e61] [cursor=pointer]: Definition
+                                  - definition [ref=f23e62]:
+                                    - generic [ref=f23e63]:
+                                      - term [ref=f23e64] [cursor=pointer]: Product
+                                      - definition [ref=f23e65]:
+                                        - list [ref=f23e66]:
+                                          - listitem [ref=f23e67]:
+                                            - link "District Manager" [ref=f23e68] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e69]:
+                                          - listitem [ref=f23e70]:
+                                            - link "Service Master" [ref=f23e71] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                      - term [ref=f23e72] [cursor=pointer]: Common Definition
+                                      - definition [ref=f23e73]:
+                                        - list [ref=f23e74]:
+                                          - listitem [ref=f23e75]:
+                                            - link "Company Setup" [ref=f23e76] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e77]:
+                                          - listitem [ref=f23e78]:
+                                            - link "Class Of Business" [ref=f23e79] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e80]:
+                                          - listitem [ref=f23e81]:
+                                            - link "Bank Setup" [ref=f23e82] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                      - term [ref=f23e83] [cursor=pointer]: Claim
+                                      - definition [ref=f23e84]:
+                                        - list [ref=f23e85]:
+                                          - listitem [ref=f23e86]:
+                                            - link "Legal Creation" [ref=f23e87] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e88]:
+                                          - listitem [ref=f23e89]:
+                                            - link "Salvage Setup" [ref=f23e90] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e91]:
+                                          - listitem [ref=f23e92]:
+                                            - link "Subro Setup" [ref=f23e93] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - list [ref=f23e94]:
+                                          - listitem [ref=f23e95]:
+                                            - link "Vendor Master Setup" [ref=f23e96] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                      - list [ref=f23e97]:
+                                        - listitem [ref=f23e98]:
+                                          - link:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e99]:
+                                        - listitem [ref=f23e100]:
+                                          - link:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e101]:
+                                        - listitem [ref=f23e102]:
+                                          - link:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e103]:
+                                        - listitem [ref=f23e104]:
+                                          - link:
+                                            - /url: javascript:void(0);
+                                  - term [ref=f23e105] [cursor=pointer]: Processing
+                                  - definition [ref=f23e106]:
+                                    - generic [ref=f23e107]:
+                                      - list [ref=f23e108]:
+                                        - listitem [ref=f23e109]:
+                                          - link "VIN Upload" [ref=f23e110] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e111]:
+                                        - listitem [ref=f23e112]:
+                                          - link "Renewal Processing" [ref=f23e113] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e114]:
+                                        - listitem [ref=f23e115]:
+                                          - link "Bank Reconciliation/Other Uploads" [ref=f23e116] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e117]:
+                                        - listitem [ref=f23e118]:
+                                          - link "Write Off" [ref=f23e119] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e120]:
+                                        - listitem [ref=f23e121]:
+                                          - link "OFAC List" [ref=f23e122] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e123]:
+                                        - listitem [ref=f23e124]:
+                                          - link "Scheduled Jobs Output" [ref=f23e125] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e126]:
+                                        - listitem [ref=f23e127]:
+                                          - link "XML Generation" [ref=f23e128] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e129]:
+                                        - listitem [ref=f23e130]:
+                                          - link "Netsuite Scheduler" [ref=f23e131] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                  - term [ref=f23e132] [cursor=pointer]: Reports And Queries
+                                  - definition [ref=f23e133]:
+                                    - generic [ref=f23e134]:
+                                      - list [ref=f23e135]:
+                                        - listitem [ref=f23e136]:
+                                          - link "Email Status" [ref=f23e137] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e138]:
+                                        - listitem [ref=f23e139]:
+                                          - link "Base Reports" [ref=f23e140] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e141]:
+                                        - listitem [ref=f23e142]:
+                                          - link "Billing Inquiry" [ref=f23e143] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e144]:
+                                        - listitem [ref=f23e145]:
+                                          - link "Upload Document" [ref=f23e146] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                  - term [ref=f23e147] [cursor=pointer]: Admin
+                                  - definition [ref=f23e148]:
+                                    - generic [ref=f23e149]:
+                                      - list [ref=f23e150]:
+                                        - listitem [ref=f23e151]:
+                                          - link "User Authorization" [ref=f23e152] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e153]:
+                                        - listitem [ref=f23e154]:
+                                          - link "About Patch" [ref=f23e155] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e156]:
+                                        - listitem [ref=f23e157]:
+                                          - link "Session Maintenance" [ref=f23e158] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                  - term [ref=f23e159] [cursor=pointer]: Customer Lookup
+                                  - definition [ref=f23e160]:
+                                    - generic [ref=f23e161]:
+                                      - list [ref=f23e162]:
+                                        - listitem [ref=f23e163]:
+                                          - link "Search Customer and Apply Payment" [ref=f23e164] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                      - list [ref=f23e165]:
+                                        - listitem [ref=f23e166]:
+                                          - link "Collection Search and Reversal" [ref=f23e167] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                      - row:
+                        - cell
+              - row "Completed Tasks" [ref=e53]:
+                - cell "Completed Tasks" [ref=e54]:
+                  - link "Completed Tasks" [ref=e56] [cursor=pointer]:
+                    - /url: javascript:void(0)
+  - status [ref=e57]
+  - generic [ref=e58]:
+    - button "Live Chat" [ref=e59] [cursor=pointer]
+    - iframe [ref=e60]:
+      - img [ref=f28e5] [cursor=pointer]
+  - iframe
+  - iframe
